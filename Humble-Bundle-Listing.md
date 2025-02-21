@@ -1,5 +1,5 @@
 | Product | Date | Total | Keys or files ? | Checked |
-| --- | :-: | :-: | :-: |
+| --- | :-: | :-: | :-: | :-: |
 | Humble Tech Book Bundle: Tools for Data Engineers by Packt | Dec 15, 2024 | €25.00 | Files | Yes |
 | The Complete Learn to Code Python and ML Megabundle | Nov 11, 2024 | €22.64 | Key |
 | Data Management Bootcamp and Skills Academy | Sep 4, 2024 | €23.09 | Key |
