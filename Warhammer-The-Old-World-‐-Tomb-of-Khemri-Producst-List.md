@@ -1,5 +1,5 @@
-| Item | Price | In boxed set ? | Owned |
-| --- | --- | :-: | :-: | :-: |
+| Item | Price | In boxed set ? | Owned | 
+| --- | --- | :-: | :-: |
 | **Warhammer: The Old World Core Set – Tomb Kings of Khemri Edition** | €237.00 | Not relevant |Yes |
 | **Warhammer: The Old World - Ravening Hordes** | €41.00 | No | Yes |  |
 | **Arcane Journal: Tomb Kings of Khemri** | €21.50 | No | Yes |
