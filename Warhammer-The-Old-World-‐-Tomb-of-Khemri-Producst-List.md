@@ -11,7 +11,7 @@
 | Khemrian Warsphinx | €62.50 | No | No |
 | **Necrosphinx** | €62.50 | No | Yes | |
 | **Sepulchral Stalkers** | €55.00 | No | Yes | |
-| **Tomb Guard** | €67.50 | No | No |
+| **Tomb Guard** | €67.50 | No | Yes |
 | Screaming Skull Catapult | €49.00 | No | No |
 | Necrolith Colossus | €65.00 | No | No |
 | Carrion | €61.00 | No | No |
