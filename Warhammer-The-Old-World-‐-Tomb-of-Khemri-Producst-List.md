@@ -11,7 +11,7 @@
 | Khemrian Warsphinx | €62.50 | No | No |
 | **Necrosphinx** | €62.50 | No | Yes | |
 | **Sepulchral Stalkers** | €55.00 | No | Yes | |
-| Tomb Guard | €67.50 | No | No |
+| **Tomb Guard** | €67.50 | Yes | No |
 | Screaming Skull Catapult | €49.00 | No | No |
 | Necrolith Colossus | €65.00 | No | No |
 | Carrion | €61.00 | No | No |
@@ -25,6 +25,6 @@
 | Tomb Scorpion | €33.00 | No | No |
 | Nekaph, Emissary of Settra | €34.00 | No | No |
 | Ushabti with Greatbows | €70.00 | No | No |
-| Settra The Imperishable | €47.50 | No | No |
+| **Settra The Imperishable** | €47.50 | Yes | No |
 | **Tomb King** | €30.00 | Yes | (Yes in boxed set) |
 | Tomb Kings of Khemri: Battle Standard Bearer | €30.00 |  No | No |
