@@ -25,6 +25,6 @@
 | Tomb Scorpion | €33.00 | No | No |
 | Nekaph, Emissary of Settra | €34.00 | No | No |
 | Ushabti with Greatbows | €70.00 | No | No |
-| **Settra The Imperishable** | €47.50 | Yes | No |
+| **Settra The Imperishable** | €47.50 | No | Yes |
 | **Tomb King** | €30.00 | No | (Yes in boxed set) | Yes | 
 | Tomb Kings of Khemri: Battle Standard Bearer | €30.00 |  No | No |
