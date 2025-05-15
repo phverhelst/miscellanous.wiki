@@ -2,7 +2,7 @@
 | --- | --- | :-: | :-: | :-: |
 | **Warhammer: The Old World Core Set – Tomb Kings of Khemri Edition** | €237.00 | Not relevant |Yes |
 | **Warhammer: The Old World - Ravening Hordes** | €41.00 | No | Yes |  |
-| Arcane Journal: Tomb Kings of Khemri | €21.50 | No | No |
+| **Arcane Journal: Tomb Kings of Khemri** | €21.50 | No | Yes |
 | Skeleton Chariots | €67.50 | Yes | (Yes in boxed set) |
 | **Tomb Kings Skeleton Horsemen/Horse Archers** | €55.00 | Yes | (Yes in boxed set) |
 | **Tomb Kings Skeleton Warriors/Archers** | €67.50 | Yes | (Yes in boxed set) |
