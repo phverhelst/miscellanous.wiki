@@ -1,7 +1,7 @@
 **Purchase List**
 
 | Item | Price | In boxed set ? |
-| --- | --- | :-: | :-: |
+| --- | --- | :-: |
 | Necropolis Knights | €55.00 | No |
 | Khemrian Warsphinx | €62.50 | No |
 | Screaming Skull Catapult | €49.00 | No |
@@ -26,12 +26,12 @@
 | Item | Price | In boxed set ? |
 | --- | --- | :-: |
 | Warhammer: The Old World Core Set – Tomb Kings of Khemri Edition** | €237.00 | Not relevant |
-| Warhammer: The Old World - Ravening Hordes** | €41.00 | No |
-| Arcane Journal: Tomb Kings of Khemri** | €21.50 | No |
 | Skeleton Chariots | €67.50 | Yes, in boxed set |
 | Tomb Kings Skeleton Horsemen/Horse Archers** | €55.00 | Yes in boxed set |
 | Tomb Kings Skeleton Warriors/Archers** | €67.50 | Yes in boxed set |
 | Tomb King/Liche Priest on Necrolith Bone Dragon** | €82.50 | Yes in boxed set |
+| Warhammer: The Old World - Ravening Hordes** | €41.00 | No |
+| Arcane Journal: Tomb Kings of Khemri** | €21.50 | No |
 | Necrosphinx** | €62.50 | No |
 | Sepulchral Stalkers** | €55.00 | No |
 | **Tomb Guard** | €67.50 | No |
