@@ -35,7 +35,7 @@
 | Humble Book Bundle: Makerspace by No Starch Press | Mar 28, 2018 US$20.00
 | The Darkness II | Mar 27, 2018 --
 | F1 2015 | Mar 22, 2018 --
-| Humble Book Bundle: A.I. by Packt Mar 21, 2018 US$1.00
+| Humble Book Bundle: A.I. by Packt | Mar 21, 2018 US$1.00
 | Humble Book Bundle: DIY Electronics by Wiley | Mar 21, 2018 US$1.00
 | Humble Jumbo Bundle 11 | Mar 21, 2018 US$6.00
 | Humble Software Bundle: MAGIX Sounds of Music | Mar 13, 2018 US$30.00
