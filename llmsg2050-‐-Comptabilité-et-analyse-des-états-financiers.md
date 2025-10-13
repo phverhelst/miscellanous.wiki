@@ -10,12 +10,12 @@ Toutes les sociétés doivent établir et publier leurs comptes annuels
 Comptabilité partie double  
 Schéma légal  
 Compte déposés à la BNB  
-3 types de comptes annuels : micro, abrégé et complet 
+3 types de comptes annuels : micro, abrégé et complet  
 -> en fonction de la taille de la société, plus elle est grande, critère de taille  
--> stakeholder, partie prenante, peut s'assurer du sérieux de l'entreprise : fournisseur, banque, clients, etc.
--> nombre d'ETP, bilan, chiffre d'affaire
--> dépasser les critères deux ans d'affilé
-seul schéma complet vérifié par les réviseurs d'entreprise
+-> stakeholder, partie prenante, peut s'assurer du sérieux de l'entreprise : fournisseur, banque, clients, etc.  
+-> nombre d'ETP, bilan, chiffre d'affaire  
+-> dépasser les critères deux ans d'affilé  
+seul schéma complet vérifié par les réviseurs d'entreprise  
 
 
 
