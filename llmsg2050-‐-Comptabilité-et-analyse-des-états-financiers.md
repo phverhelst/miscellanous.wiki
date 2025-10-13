@@ -1,11 +1,11 @@
 # 15/9/25
 
-Deux grandes parties, la comptabilité et l'analyse financière.
-rem. Importance du cash dans les comptes annuels
-Obligation de tenir une comptabilité respectant la législation belge.
-IFRS = International Financial Reporting Standards
-GAAP = Generally Accepted Accounting Principles
-BE GAAP 4 = GAAP belge Classe 4
+Deux grandes parties, la comptabilité et l'analyse financière  
+rem. Importance du cash dans les comptes annuels  
+Obligation de tenir une comptabilité respectant la législation belge  
+IFRS = International Financial Reporting Standards 
+GAAP = Generally Accepted Accounting Principles 
+BE GAAP 4 = GAAP belge Classe 4 
 Toutes les sociétés doivent établir et publier leurs comptes annuels
 Comptabilité partie double
 Schéma légal
