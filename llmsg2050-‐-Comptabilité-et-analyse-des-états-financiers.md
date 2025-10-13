@@ -17,5 +17,14 @@ Compte déposés à la BNB
 -> dépasser les critères deux ans d'affilé  
 seul schéma complet vérifié par les réviseurs d'entreprise  
 
+6/10/25
+
+Question sur l'augmentation de capital  
+L'actif et le passif
+Question capital disponible, indisponible
+Le bilan
+-> gauche actif, droite passif
+-> ordre de liquidité croissante
+-> 
 
 
